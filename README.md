@@ -1,3 +1,5 @@
+<img src="logo.png" width="128" alt="Logo">
+
 # Apagar Fotos por Mês
 
 App Android que mostra as fotos e vídeos do celular separados por mês e apaga os meses escolhidos.

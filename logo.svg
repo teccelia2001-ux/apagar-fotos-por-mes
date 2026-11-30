@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E88E5"/>
+      <stop offset="1" stop-color="#5E35B1"/>
+    </linearGradient>
+    <clipPath id="cartao">
+      <path d="M37,38h30a5,5 0 0 1 5,5v24a5,5 0 0 1 -5,5h-30a5,5 0 0 1 -5,-5v-24a5,5 0 0 1 5,-5z"/>
+    </clipPath>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#fundo)"/>
+  <!-- cartão: calendário com foto -->
+  <path fill="#FFFFFF" d="M37,38h30a5,5 0 0 1 5,5v24a5,5 0 0 1 -5,5h-30a5,5 0 0 1 -5,-5v-24a5,5 0 0 1 5,-5z"/>
+  <g clip-path="url(#cartao)">
+    <path fill="#E53935" d="M32,38h40v10h-40z"/>
+    <circle fill="#FFB300" cx="42" cy="55" r="3.5"/>
+    <path fill="#66BB6A" d="M32,72L32,66L42,57L50,64L56,59L72,70L72,72Z"/>
+    <path fill="#2E7D32" d="M32,72L46,62L60,72Z"/>
+  </g>
+  <!-- argolas do calendário -->
+  <path fill="#FFFFFF" d="M41,34a2,2 0 0 1 2,2v5a2,2 0 0 1 -4,0v-5a2,2 0 0 1 2,-2z"/>
+  <path fill="#FFFFFF" d="M63,34a2,2 0 0 1 2,2v5a2,2 0 0 1 -4,0v-5a2,2 0 0 1 2,-2z"/>
+  <!-- selo da lixeira -->
+  <circle fill="#FFFFFF" cx="67" cy="67" r="11.5"/>
+  <circle fill="#E53935" cx="67" cy="67" r="9.5"/>
+  <g transform="translate(58.6,58.6) scale(0.7)">
+    <path fill="#FFFFFF" d="M6,19c0,1.1 0.9,2 2,2h8c1.1,0 2,-0.9 2,-2V7H6v12zM19,4h-3.5l-1,-1h-5l-1,1H5v2h14V4z"/>
+  </g>
+</svg>
